@@ -1,0 +1,131 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/form/css/form.css",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "Referer",
+                "value": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180"
+            },
+            {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "etag",
+                "value": "W/\"67d97991-1991\""
+            },
+            {
+                "name": "age",
+                "value": "107345"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NkrKL6Jp73NZhIrlssZ0Araup3O4H6OUy29O9JEJuMF62g0OByzjEgoyFtm8UdflY5nj7onmsPrXm%2BLF1cRjqcnGvU3xODZ%2BoPsEtA%3D%3D\"}]}"
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 07:05:17 GMT"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:54:22 GMT"
+            },
+            {
+                "name": "content-type",
+                "value": "text/css"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f4f7da945a13-MXP"
+            },
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 6545,
+            "mimeType": "text/css",
+            "text": "@import \"flags.css\";\n@import \"intlTelInput.css\";\n@import \"modal-error.css\";\n\n@font-face {\n  font-family: \"FontAwesome\";\n  src: url(\"//netdna.bootstrapcdn.com/font-awesome/4.5.0/fonts/fontawesome-webfont.eot?v=4.5.0\");\n  src: url(\"//netdna.bootstrapcdn.com/font-awesome/4.5.0/fonts/fontawesome-webfont.eot?#iefix&v=4.5.0\") format(\"embedded-opentype\"),\n    url(\"//netdna.bootstrapcdn.com/font-awesome/4.5.0/fonts/fontawesome-webfont.woff?v=4.5.0\") format(\"woff\"),\n    url(\"//netdna.bootstrapcdn.com/font-awesome/4.5.0/fonts/fontawesome-webfont.ttf?v=4.5.0\") format(\"truetype\"),\n    url(\"//netdna.bootstrapcdn.com/font-awesome/4.5.0/fonts/fontawesome-webfont.svg?v=4.5.0#fontawesomeregular\") format(\"svg\");\n  font-weight: normal;\n  font-style: normal;\n}\n\ninput {\n  /* width: 100%; */\n  color: #000;\n}\n\n.form {\n  padding: 10px;\n  border-radius: 12px;\n  background-color: #fff;\n}\n\n.form-control {\n  border-bottom: 1px solid #000;\n}\n\n.form-input {\n  background-color: #fff;\n  height: 46px;\n  border: 1px solid #ff0000;\n  margin-bottom: 15px;\n\n}\n\n.phone-eror-mess {\n  display: block;\n  width: 100%;\n  color: #fff;\n  line-height: 1.2em;\n  background-color: red;\n  margin-bottom: 15px;\n}\n\n.input-group .form-control::placeholder {\n  font-weight: 300;\n}\n\n.form-input {\n  width: 100%;\n  padding-left: 20px;\n}\n\n.iti__selected-flag {\n  z-index: 10;\n}\n\n.form_error_msg {\n  color: #ff0000;\n  position: absolute;\n  top: 42px;\n  left: 0;\n}\n\n.form-error-content {\n  margin-bottom: 10px;\n\n  text-align: center;\n  background: #cb0d0d;\n  color: #fff;\n  text-transform: uppercase;\n  padding: 5px;\n  display: none;\n}\n\n.form-error-content.active {\n  display: block;\n}\n\n.form-preloader {\n  display: none;\n  position: absolute;\n  top: 0;\n  bottom: 0;\n  right: 0;\n  left: 0;\n  z-index: 100;\n  background: rgba(0, 0, 0, 0.7);\n\n  align-content: center;\n  justify-content: center;\n  height: 100%;\n}\n\n.form-preloader.active {\n  display: flex;\n}\n\n.form-preloader__img {\n  width: 50px;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n\nimg {\n  /* width: 100%; */\n}\n\n.top-form {\n  font-weight: bold;\n}\n\n.reg-error {\n  color: #ff0000;\n}\n\n.form_has_error {\n  color: #ff0000;\n}\n\n.reg-form_error {\n  text-align: center;\n  margin: 25px 0 15px;\n  color: #ff0000;\n  position: absolute;\n  bottom: 39px;\n  width: 100%;\n}\n\n.reg-form .popup {\n  box-sizing: border-box;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 101;\n}\n\n.reg-form .popup .overlay {\n  position: fixed;\n  top: 0;\n  left: 0;\n  background: rgba(0, 0, 0, 0.5);\n  z-index: 95;\n  width: 100%;\n  height: 100%;\n}\n\n.reg-form .popup .container {\n  display: block;\n  width: 320px;\n  padding: 20px;\n  margin: 5% auto 0;\n  position: relative;\n  background: #fff;\n  z-index: 100;\n  box-sizing: border-box;\n  -webkit-box-shadow: 2px 2px 3px 3px rgba(0, 0, 0, 0.3);\n  -moz-box-shadow: 2px 2px 3px 3px rgba(0, 0, 0, 0.3);\n  box-shadow: 2px 2px 3px 3px rgba(0, 0, 0, 0.3);\n  text-align: center;\n}\n\n.buttonSend {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  position: relative;\n  background-color: #D21B30;\n}\n\n.loadBtn {\n  position: absolute;\n  top: 50%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n  max-width: 20px;\n  max-height: 20px;\n}\n\n.btnFormText {\n  margin: 0 !important;\n  color: inherit;\n}\n\n.form-group {\n  text-align: center;\n  width: 100%;\n  position: relative;\n  margin-bottom: 15px;\n}\n\n.valid:-webkit-autofill {\n  appearance: none;\n  border: 1px solid green;\n  position: relative;\n  background-color: #0dfc703b;\n}\n\n.isValid:-webkit-autofill {\n  appearance: none;\n  border: 1px solid red !important;\n  position: relative;\n}\n\n.iti {\n  width: 100%;\n  color: #000;\n}\n\n.fa__err,\n.fa__checked {\n  display: none;\n  cursor: pointer;\n}\n\n.fa__errInfo {\n  display: none;\n  max-width: 180px;\n  padding: 4px;\n  line-height: 1;\n  text-align: start;\n}\n\n.form-group .btn {\n  margin: 0 auto;\n  height: 50px;\n  width: 100%;\n  border-radius: 5px;\n  /* font-size: 21px; */\n  font-family: Open Sans, sans-serif;\n  font-weight: 700;\n  line-height: 23px;\n\n  box-shadow: 0 4px 4px 0 rgb(0 0 0 / 20%);\n  color: #fff;\n  border: 1px solid #fff;\n}\n\n.form-group .btn img {\n  margin-right: 10px;\n}\n\n.valid {\n  border-bottom: 1px solid green;\n  position: relative;\n  color: #000;\n  background-color: #bcfdb5 !important;\n}\n\n.isValid {\n  border-bottom: 1px solid red !important;\n  position: relative;\n  color: #fff;\n  background-color: #fc310d96 !important;\n}\n\n.isValid::placeholder {\n  color: #fff;\n}\n\n.isValid+span {\n  display: block;\n}\n\n.isValid+.fa__err,\n.valid+i {\n  display: block;\n  position: absolute;\n  font-family: \"FontAwesome\";\n  font-weight: 600;\n  font-size: 16px;\n  top: 40%;\n  right: 10px;\n  transform: translate(0, -50%);\n  z-index: 100;\n  color: #fff;\n  font-style: normal;\n  color: #e74c3c;\n  visibility: visible;\n}\n\n.valid+i {\n  color: #2ecc71;\n}\n\n.isValid+.fa__err::before {\n  content: \"\\f06a\";\n}\n\n.valid+i::before {\n  content: \"\\f058\";\n}\n\n.isValid+.fa__err+.fa__errInfo {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  position: absolute;\n  right: 5px;\n  top: -54%;\n  padding: 5px;\n  color: RED;\n  font-size: 10px;\n  background: #fff;\n  border: 1px solid red !important;\n  border-radius: 8px !important;\n  z-index: 200;\n}\n\n.notvalidphone {\n  background-color: rgb(253, 164, 164) !important;\n  border: 1px solid red !important;\n}\n\n.initial {\n  border: 1px solid gray !important;\n}\n\n@media (max-width: 400px) {\n  .fa__errInfo {\n    max-width: 150px;\n  }\n\n  .input-group--name {\n    width: 100% !important;\n  }\n}\n\n/* PRELOADER */\n\n.preloaderWrapperForm {\n  position: fixed;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  width: 100%;\n  height: 100%;\n  top: 0;\n  left: 0;\n  background: #000000d4;\n  z-index: 9999;\n  text-align: center;\n  margin-top: 50px;\n  margin: 0 !important;\n}\n\n.preloaderWrapperForm span {\n  width: 5px;\n  height: 50px;\n  background: linear-gradient(180deg, #7f4095, #fb3393);\n  display: inline-block;\n  margin: 0 1px;\n  border-radius: 50px;\n  animation: animade 1.5s infinite ease-in-out;\n  margin-right: 4px !important;\n}\n\n@keyframes animade {\n\n  0%,\n  50%,\n  100% {\n    transform: scaleY(0.5);\n  }\n\n  20% {\n    transform: scaleY(1);\n  }\n}\n\n.preloaderWrapperForm span:nth-child(1) {\n  animation-delay: 1.1s;\n}\n\n.preloaderWrapperForm span:nth-child(2) {\n  animation-delay: 1.2s;\n}\n\n.preloaderWrapperForm span:nth-child(3) {\n  animation-delay: 1.3s;\n}\n\n.preloaderWrapperForm span:nth-child(4) {\n  animation-delay: 1.4s;\n}\n\n.preloaderWrapperForm span:nth-child(5) {\n  animation-delay: 1.5s;\n}"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": 0,
+        "_transferSize": 0,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 5.690999994572252,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0,
+        "wait": 8.148999975942075,
+        "receive": 4.462999990209937,
+        "_blocked_queueing": 5.571999994572252,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

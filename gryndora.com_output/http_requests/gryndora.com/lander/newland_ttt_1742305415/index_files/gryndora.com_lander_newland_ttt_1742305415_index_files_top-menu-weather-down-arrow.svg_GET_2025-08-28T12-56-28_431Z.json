@@ -1,0 +1,131 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/index_files/top-menu-weather-down-arrow.svg",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "Referer",
+                "value": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180"
+            },
+            {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "etag",
+                "value": "W/\"67d97991-c4\""
+            },
+            {
+                "name": "age",
+                "value": "107346"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FVNcBtZsXTKAZBPUHf4nc5OrgF3BxFutyy5DQc8bgJ3G1Zag0o%2BSeZm3275enfcNtq3rlao1JvxuBIuCp0b5h57Ut%2FGwvpni1sC84Q%3D%3D\"}]}"
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 07:05:18 GMT"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:54:25 GMT"
+            },
+            {
+                "name": "content-type",
+                "value": "image/svg+xml"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f507db4d5a13-MXP"
+            },
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 196,
+            "mimeType": "image/svg+xml",
+            "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" fill=\"none\" viewBox=\"0 0 20 20\">\n    <path fill=\"#ffffff\" d=\"M15 7.842l-1.175-1.175L10 10.483 6.175 6.667 5 7.842l5 5 5-5z\"/>\n</svg>\n"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": 0,
+        "_transferSize": 0,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 93.99300000474975,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0,
+        "wait": 7.174000010516495,
+        "receive": 4.8519999836571515,
+        "_blocked_queueing": 93.85000000474975,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

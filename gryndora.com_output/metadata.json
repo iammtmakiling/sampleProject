@@ -1,0 +1,20 @@
+{
+    "version": "1.2",
+    "creator": {
+        "name": "WebInspector",
+        "version": "537.36"
+    },
+    "browser": null,
+    "pages": [
+        {
+            "startedDateTime": "2025-08-28T12:56:26.088Z",
+            "id": "page_1",
+            "title": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180",
+            "pageTimings": {
+                "onContentLoad": 9298.49999997532,
+                "onLoad": 15470.718999975361
+            }
+        }
+    ],
+    "comment": null
+}

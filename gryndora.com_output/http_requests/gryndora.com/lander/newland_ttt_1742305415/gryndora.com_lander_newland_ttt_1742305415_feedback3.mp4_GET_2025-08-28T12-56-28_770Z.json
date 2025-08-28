@@ -1,0 +1,146 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/feedback3.mp4",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "Referer",
+                "value": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180"
+            },
+            {
+                "name": "Accept-Encoding",
+                "value": "identity;q=1, *;q=0"
+            },
+            {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "Range",
+                "value": "bytes=0-"
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 206,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "etag",
+                "value": "\"67d97991-3e431f\""
+            },
+            {
+                "name": "age",
+                "value": "107357"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FKx%2BiGQnjUtxeVfUcAV2fuXCobYP80IB2SZlB4foxWEc%2BrZVMM0ikuAW67KsdyIOhisaZwBnAVo7UPuN55j1zifF7EfIPSWsnoIEqg%3D%3D\"}]}"
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 07:05:19 GMT"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:54:36 GMT"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            },
+            {
+                "name": "content-type",
+                "value": "video/mp4"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "Content-Range",
+                "value": "bytes 0-4080414/4080415"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f54f0c7e0e25-MXP"
+            },
+            {
+                "name": "accept-ranges",
+                "value": "bytes"
+            },
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "Content-Length",
+                "value": "4080415"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 2097152,
+            "mimeType": "video/mp4"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": 0,
+        "_transferSize": 0,
+        "_error": "net::ERR_ABORTED",
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 1369.29699998796,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0,
+        "wait": 11.294999984279276,
+        "receive": 9757.663000025786,
+        "_blocked_queueing": 1369.0969999879599,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

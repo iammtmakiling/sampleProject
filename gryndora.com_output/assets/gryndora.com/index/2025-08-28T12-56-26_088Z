@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="tr" prefix="og: http://ogp.me/ns#" class="">
+
+<head><base href="/lander/newland_ttt_1742305415/index.php">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+  <title>
+    Cumhurbaşkanı Erdoğan'a Kırgızistan'da Manas Nişanı takdim edildi | TRT
+    Haber Foto Galeri
+  </title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+  <link rel="stylesheet" type="text/css" href="./index_files/bootstrap.min.css" />
+  <link rel="stylesheet" type="text/css" href="./index_files/styles.min.css?v=3" />
+  <link rel="stylesheet" type="text/css" media="screen and (max-width: 576px)" href="./index_files/style-576.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 576.1px) and (max-width: 768px)"
+        href="./index_files/style-576-768.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 576.1px) and (max-width: 1040px)"
+        href="./index_files/style-576-1040.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 768.1px) and (max-width: 1040px)"
+        href="./index_files/style-768-1040.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 1040.1px) and (max-width: 1270px)"
+        href="./index_files/style-1040-1270.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 1270.1px) and (max-width: 1470px)"
+        href="./index_files/style-1270-1470.min.css" />
+  <link rel="stylesheet" type="text/css" media="screen and (min-width: 1470.1px)"
+        href="./index_files/style-1470.min.css" />
+
+  <style>
+    strong {
+      font-family: TRT-Bold, sans-serif;
+    }
+
+    .linky {
+      font-family: TRT-Bold, sans-serif;
+      font-weight: bold;
+      display: inline !important;
+      color: #ffe88d;
+    }
+
+    .listy li {
+      margin-bottom: 10px;
+    }
+
+    .container .next-gallery-container {
+      position: fixed !important;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 68px;
+      display: flex;
+      flex-flow: row nowrap;
+      background-color: #e40005;
+      color: #fff;
+    }
+
+    .next-gallery-container img {
+      background: #fff !important;
+    }
+
+    .container .next-gallery-container .title-container {
+      height: 68px;
+      padding: 12px;
+    }
+
+    .container .next-gallery-container .title-container .gallery-title {
+      font-family: TRT-Bold, sans-serif;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0;
+      color: #242424;
+      margin-top: 8px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      color: #fff;
+    }
+  </style>
+
+  <script type="application/javascript">
+    function getCookie(name) {
+      var v = document.cookie.match("(^|;) ?" + name + "=([^;]*)(;|$)");
+      return v ? v[2] : null;
+    }
+
+    function setCookie(name, value, days) {
+      var d = new Date();
+      d.setTime(d.getTime() + 24 * 60 * 60 * 1000 * days);
+      document.cookie =
+        name + "=" + value + ";path=/;expires=" + d.toGMTString();
+    }
+
+    function getSubId() {
+      var params = new URLSearchParams(document.location.search.substr(1));
+      if (!"2jto2mm18sv69".match("{")) {
+        return "2jto2mm18sv69";
+      }
+      var clientSubid =
+        '';
+      if (!clientSubid.match(">")) {
+        return clientSubid;
+      }
+      if (params.get("_subid")) {
+        return params.get("_subid");
+      }
+      if (params.get("subid")) {
+        return params.get("subid");
+      }
+      if (getCookie("subid")) {
+        return getCookie("subid");
+      }
+    }
+
+    function getToken() {
+      var params = new URLSearchParams(document.location.search.substr(1));
+      if (!"uuid_2jto2mm18sv69_2jto2mm18sv6968b051fabb6424.64414410".match("{")) {
+        return "uuid_2jto2mm18sv69_2jto2mm18sv6968b051fabb6424.64414410";
+      }
+      var clientToken =
+        '';
+      if (!clientToken.match(">")) {
+        return clientToken;
+      }
+      if (params.get("_token")) {
+        return params.get("_token");
+      }
+      if (params.get("token")) {
+        return params.get("token");
+      }
+      if (getCookie("token")) {
+        return getCookie("token");
+      }
+      return null;
+    }
+
+    function getaf() {
+      var params = new URLSearchParams(document.location.search.substr(1));
+      if (!"13".match("{")) {
+        return "13";
+      }
+      if (params.get("aff")) {
+        return params.get("aff");
+      }
+
+      if (getCookie("aff")) {
+        return getCookie("aff");
+      }
+
+      return null;
+    }
+    function getFlow() {
+      var params = new URLSearchParams(document.location.search.substr(1));
+      if (!"160".match("{")) {
+        return "160";
+      }
+      if (params.get("flow")) {
+        return params.get("flow");
+      }
+
+      if (getCookie("flow")) {
+        return getCookie("flow");
+      }
+
+      return null;
+    }
+
+    function getPixel() {
+      var params = new URLSearchParams(document.location.search.substr(1));
+      if (!"740638405533945".match("{")) {
+        return "740638405533945";
+      }
+      if (params.get("pixel")) {
+        return params.get("pixel");
+      }
+
+      if (getCookie("pixel")) {
+        return getCookie("pixel");
+      }
+
+      return null;
+    }
+
+    if (typeof URLSearchParams === "function") {
+      document.addEventListener("DOMContentLoaded", function (event) {
+        var params = new URLSearchParams(document.location.search.substr(1));
+        var subid = getSubId();
+        var token = getToken();
+        var aff = getaf();
+        var flow = getFlow();
+        var pixel = getPixel();
+
+        params.set("_token", token);
+        setCookie("pixel", pixel);
+        setCookie("token", token);
+        setCookie("subid", subid);
+        setCookie("aff", aff);
+        setCookie("flow", flow);
+      });
+    }
+  </script>
+  <!-- Facebook Pixel Code -->
+  <script type="application/javascript">
+    var date = new Date();
+    date.setTime(date.getTime() + 5 * 24 * 60 * 60 * 1000);
+    if (!"740638405533945".match("{")) {
+      document.cookie =
+        "pixel=740638405533945; " + "expires=" + date.toUTCString() + "";
+    }
+
+    var matches = document.cookie.match(
+      new RegExp("(?:^|; )" + "pixel" + "=([^;]*)")
+    );
+    var pixel = matches ? decodeURIComponent(matches[1]) : undefined;
+
+    !(function (f, b, e, v, n, t, s) {
+      if (f.fbq) return;
+      n = f.fbq = function () {
+        n.callMethod
+          ? n.callMethod.apply(n, arguments)
+          : n.queue.push(arguments);
+      };
+      if (!f._fbq) f._fbq = n;
+      n.push = n;
+      n.loaded = !0;
+      n.version = "2.0";
+      n.queue = [];
+      t = b.createElement(e);
+      t.async = !0;
+      t.src = v;
+      s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s);
+    })(
+      window,
+      document,
+      "script",
+      "https://connect.facebook.net/en_US/fbevents.js"
+    );
+    fbq("init", pixel);
+    fbq("track", "PageView");
+  </script>
+  <!-- End Facebook Pixel Code -->
+
+  <link rel="stylesheet" href="./form/css/form.css" />
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "p0nf82o645");
+</script>
+</head>
+
+<body class="dark" data-new-gr-c-s-check-loaded="14.1207.0" data-gr-ext-installed="">
+  <div class="header">
+    <div class="top-menu-container sticky">
+      <div class="mega-menu-button"></div>
+      <div class="top-menu-wrapper" style="margin-left: auto">
+        <a href="#form" onclick="document.location.hash='form';return false;" target="_self">
+          <img class="logo" src="./index_files/logo.svg" width="183" height="32" title="Son Dakika Haberler"
+               alt="Son Dakika Haberler" />
+        </a>
+
+        <ul class="top-menu-left">
+          <li class="sub">
+            <a href="javascript:void(0);" title="SICAK">
+              SICAK <i class="arrow"></i>
+            </a>
+            <ul class="menu-dropdown vertical-scroll one-column left-align">
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="GÜNDEM"> GÜNDEM </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TÜRKİYE"> TÜRKİYE </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="DÜNYA"> DÜNYA </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TÜRK DÜNYASI"> TÜRK DÜNYASI </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="EKONOMİ"> EKONOMİ </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="SPOR"> SPOR </a>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <a href="#form" onclick="document.location.hash='form';return false;" title="SAVUNMA"> SAVUNMA </a>
+          </li>
+          <li>
+            <a href="#form" onclick="document.location.hash='form';return false;" title="ÇOCUK"> ÇOCUK </a>
+          </li>
+          <li>
+            <a href="#form" onclick="document.location.hash='form';return false;" title="ÖZEL HABER"> ÖZEL HABER </a>
+          </li>
+          <li>
+            <a href="#form" onclick="document.location.hash='form';return false;" title="DOSYA HABER"> DOSYA HABER </a>
+          </li>
+          <li class="sub">
+            <a href="javascript:void(0);" title="DİĞER">
+              DİĞER <i class="arrow"></i>
+            </a>
+            <ul class="menu-dropdown vertical-scroll right-align">
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="SON HABERLER"> SON HABERLER </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TÜM MANŞETLER"> TÜM MANŞETLER </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="FOTO FOKUS"> FOTO FOKUS </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="DÜNYA DIŞI"> DÜNYA DIŞI </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="VİDEO GALERİ"> VİDEO GALERİ </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="KÜLTÜR-SANAT"> KÜLTÜR-SANAT </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="DOSYA HABER"> DOSYA HABER </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="YAŞAM"> YAŞAM </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="SAĞLIK"> SAĞLIK </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="GEZİ"> GEZİ </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TEKNOLOJİ"> TEKNOLOJİ </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="ÇEVRE"> ÇEVRE </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="EĞİTİM"> EĞİTİM </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="GÜNCEL"> GÜNCEL </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="HAVA DURUMU"> HAVA DURUMU </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="PODCAST"> PODCAST </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="HAVA UYARILARI"> HAVA UYARILARI </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TRT&#39;DEN HABERLER">
+                  TRT'DEN HABERLER
+                </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TRT ARŞİV"> TRT ARŞİV </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="TRT AKADEMİ"> TRT AKADEMİ </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" title="PROGRAMLAR"> PROGRAMLAR </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <div class="top-menu-weather-container">
+          <a href="#form" onclick="document.location.hash='form';return false;" class="site-url" target="_self">
+            <img src="./index_files/5.png" class="icon" width="30" height="30" alt="Duman" id="headerWeatherIcon" />
+          </a>
+          <a href="#form" onclick="document.location.hash='form';return false;" class="site-url" target="_self">
+            <span class="temp" id="headerWeatherTemp">16.3ºC</span>
+          </a>
+          <span class="city-wrapper">
+            <a href="#form" onclick="document.location.hash='form';return false;" class="site-url" target="_self">
+              <span id="headerWeatherCity">Ankara</span>
+            </a>
+            <img src="./index_files/top-menu-weather-down-arrow.svg" id="topMenuWeatherArrow" class="arrow" width="20"
+                 height="20" />
+          </span>
+          <ul id="headerWeatherCityList" class="city-list vertical-scroll">
+            <li data-val="adana">Adana</li>
+            <li data-val="adiyaman">Adıyaman</li>
+            <li data-val="afyonkarahisar">Afyonkarahisar</li>
+            <li data-val="agri">Ağrı</li>
+            <li data-val="aksaray">Aksaray</li>
+            <li data-val="amasya">Amasya</li>
+            <li data-val="ankara">Ankara</li>
+            <li data-val="antalya">Antalya</li>
+            <li data-val="ardahan">Ardahan</li>
+            <li data-val="artvin">Artvin</li>
+            <li data-val="aydin">Aydın</li>
+            <li data-val="balikesir">Balıkesir</li>
+            <li data-val="bartin">Bartın</li>
+            <li data-val="batman">Batman</li>
+            <li data-val="bayburt">Bayburt</li>
+            <li data-val="bilecik">Bilecik</li>
+            <li data-val="bingol">Bingöl</li>
+            <li data-val="bitlis">Bitlis</li>
+            <li data-val="bolu">Bolu</li>
+            <li data-val="burdur">Burdur</li>
+            <li data-val="bursa">Bursa</li>
+            <li data-val="canakkale">Çanakkale</li>
+            <li data-val="cankiri">Çankırı</li>
+            <li data-val="corum">Çorum</li>
+            <li data-val="denizli">Denizli</li>
+            <li data-val="diyarbakir">Diyarbakır</li>
+            <li data-val="duzce">Düzce</li>
+            <li data-val="edirne">Edirne</li>
+            <li data-val="elazig">Elazığ</li>
+            <li data-val="erzincan">Erzincan</li>
+            <li data-val="erzurum">Erzurum</li>
+            <li data-val="eskisehir">Eskişehir</li>
+            <li data-val="gaziantep">Gaziantep</li>
+            <li data-val="giresun">Giresun</li>
+            <li data-val="gumushane">Gümüşhane</li>
+            <li data-val="hakkari">Hakkari</li>
+            <li data-val="hatay">Hatay</li>
+            <li data-val="igdir">Iğdır</li>
+            <li data-val="isparta">Isparta</li>
+            <li data-val="istanbul">İstanbul</li>
+            <li data-val="izmir">İzmir</li>
+            <li data-val="kahramanmaras">Kahramanmaraş</li>
+            <li data-val="karabuk">Karabük</li>
+            <li data-val="karaman">Karaman</li>
+            <li data-val="kars">Kars</li>
+            <li data-val="kastamonu">Kastamonu</li>
+            <li data-val="kayseri">Kayseri</li>
+            <li data-val="kirikkale">Kırıkkale</li>
+            <li data-val="kirklareli">Kırklareli</li>
+            <li data-val="kirsehir">Kırşehir</li>
+            <li data-val="kilis">Kilis</li>
+            <li data-val="kocaeli">Kocaeli</li>
+            <li data-val="konya">Konya</li>
+            <li data-val="kutahya">Kütahya</li>
+            <li data-val="malatya">Malatya</li>
+            <li data-val="manisa">Manisa</li>
+            <li data-val="mardin">Mardin</li>
+            <li data-val="mersin">Mersin</li>
+            <li data-val="mugla">Muğla</li>
+            <li data-val="mus">Muş</li>
+            <li data-val="nevsehir">Nevşehir</li>
+            <li data-val="nigde">Niğde</li>
+            <li data-val="ordu">Ordu</li>
+            <li data-val="osmaniye">Osmaniye</li>
+            <li data-val="rize">Rize</li>
+            <li data-val="sakarya">Sakarya</li>
+            <li data-val="samsun">Samsun</li>
+            <li data-val="siirt">Siirt</li>
+            <li data-val="sinop">Sinop</li>
+            <li data-val="sivas">Sivas</li>
+            <li data-val="sanliurfa">Şanlıurfa</li>
+            <li data-val="sirnak">Şırnak</li>
+            <li data-val="tekirdag">Tekirdağ</li>
+            <li data-val="tokat">Tokat</li>
+            <li data-val="trabzon">Trabzon</li>
+            <li data-val="tunceli">Tunceli</li>
+            <li data-val="usak">Uşak</li>
+            <li data-val="van">Van</li>
+            <li data-val="yalova">Yalova</li>
+            <li data-val="yozgat">Yozgat</li>
+            <li data-val="zonguldak">Zonguldak</li>
+          </ul>
+        </div>
+        <ul class="top-menu-right">
+          <li class="top-menu-search-container" id="topMenuSearchBoxContainer" style="display: none">
+            <img src="./index_files/mobile-mega-menu-search-icon.svg" id="topMenuSearchIcon" width="28" height="28" />
+            <input type="hidden" name="token" id="topMenuSearchToken" value="" />
+            <input type="text" name="aranan" id="topMenuSearchInput" placeholder="Arama kelimesi" autocomplete="off" />
+            <input type="button" value="" id="topMenuSearchButton" alt="Ara" title="Ara" />
+          </li>
+          <li>
+            <a href="#form" onclick="document.location.hash='form';return false;" title="Canlı TV" class="site-url" target="_self">
+              <img src="./index_files/menu_live_icon.svg" width="20" height="20" alt="Canlı TV" />
+              <span class="text">CANLI</span>
+            </a>
+          </li>
+          <li>
+            <a href="javascript:void(0);" id="topMenuSearchUrl" title="Arama">
+              <img src="./index_files/menu_search_icon.svg" width="20" height="20" alt="Arama" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+ 
+    <div class="top-menu-placeholder"></div>
+
+    <div class="mobile-mega-menu-container">
+      <div class="search-container" style="display: none" id="headerMenuSearchBoxContainer">
+        <img src="./index_files/mobile-mega-menu-search-icon.svg" id="headerMenuSearchIcon" width="16" height="16" />
+        <input type="hidden" name="token" id="headerMenuSearchToken" value="" />
+        <input type="text" name="aranan" id="headerMenuSearchInput" placeholder="Arama kelimesi" autocomplete="off" />
+        <input type="button" value="" id="headerMenuSearchButton" alt="Ara" title="Ara" />
+      </div>
+
+      <ul class="mobile-menu">
+        <li>
+          <button class="menu-link" data-scroll="h1">
+            Yeni bir Cumhurbaşkanlığı Kararnamesi
+          </button>
+        </li>
+        <li>
+          <button class="menu-link" data-scroll="im2">
+            Ne kadar kazanabilirsiniz
+          </button>
+        </li>
+        <li>
+          <button class="menu-link" data-scroll="video">
+            Projede kaç katılımcı var
+          </button>
+        </li>
+        <li>
+          <button class="menu-link" data-scroll="text-frame3">
+            İnsanlar neden Türkiye Petrollerini seçiyor?
+          </button>
+        </li>
+        <li>
+          <button class="menu-link" data-scroll="text-frame7">
+            Nasıl kayıt olabilirim?
+          </button>
+        </li>
+        <li>
+          <button class="menu-link" data-scroll="red">
+            Projede kaç yer kaldı
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container mt-lg-0">
+    <div class="default-page-container photo-gallery-detail-page-container pt-0" id="galleryPageContainer">
+      <div class="gallery-detail-container" id="galleryDetail68368" data-id="68368"
+           data-url="https://www.trthaber.com/foto-galeri/han-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi/68368.html">
+        <div class="top-container">
+          <div class="main-photo-container">
+            <div class="yellow-box"></div>
+
+            <div class="gradient-top"></div>
+
+            <div class="gradient-bottom"></div>
+
+            <div class="main-photo-content-wrapper">
+              <div class="main-photo-category-social-container">
+                <a href="#form" onclick="document.location.hash='form';return false;" class="category-link site-url" title="Dünya" target="_self">
+                  <div class="main-photo-category float-left">Finans</div>
+                </a>
+
+                <div class="native-share-button float-right"
+                     data-title="Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi"
+                     data-url="https://www.trthaber.com/foto-galeri/han-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi/68368.html">
+                </div>
+
+                <div class="native-share-dialog">
+                  <div class="header">
+                    <div class="dialog-title">Paylaş</div>
+                    <div class="close-button">X</div>
+                  </div>
+                  <div class="targets">
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="button facebook-button social-share-url site-social-share-url"
+                       title="Facebook Paylaş">
+                      <i></i><span>Facebook</span>
+                    </a>
+
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="button twitter-button social-share-url site-social-share-url"
+                       title="Twitter Paylaş">
+                      <i></i><span>Twitter</span>
+                    </a>
+
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="button linkedin-button social-share-url site-social-share-url"
+                       title="LinkedIn Paylaş">
+                      <i></i><span>LinkedIn</span>
+                    </a>
+
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="button linkedin-button social-share-url site-social-share-url"
+                       title="Telegram Paylaş">
+                      <i></i><span>Telegram</span>
+                    </a>
+
+                    <a href="whatsapp://send?text=Han%20Yunus%20kentine%20s%C4%B1%C4%9F%C4%B1nan%20Filistinli%20ailelerin%20ya%C5%9Fam%20m%C3%BCcadelesi%20https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                       class="button whatsapp-button social-share-url site-social-share-url"
+                       data-mobile-url="whatsapp://send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                       data-desktop-url="https://web.whatsapp.com/send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi - Devamını Oku: https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                       data-action="share/whatsapp/share" title="WhatsApp Paylaş">
+                      <i></i><span>WhatsApp</span>
+                    </a>
+
+                    <a href="/cdn-cgi/l/email-protection#f9c68a8c9b939c9a8dc4adabaddccbc9b1989b9c8bdccbc9a998809598dcbaccdcc0bfdcbacddcbbc8959897df989489c29b969d80c4b19897dccbc9a08c978c8adccbc9929c978d90979cdccbc98adcbacddcbbc8dcbacddcc0bfdcbacddcbbc8979897dccbc9bf9095908a8d90979590dccbc99890959c959c8b9097dccbc98098dcbaccdcc0bf9894dccbc994dcbacadcbbba9a989d9c959c8a90dccbc9d4dccbc9bd9c8f9894dcbacddcbbc897dcbacddcbbc8dccbc9b6928cc3dccbc9918d8d898ac3d6d68e8e8ed78d8b8d91989b9c8bd79a9694d69f968d96d49e98959c8b90d6919897d4808c978c8ad4929c978d90979cd48a909e90979897d49f9095908a8d90979590d49890959c959c8b9097d480988a9894d4948c9a989d9c959c8a90d6cfc1cacfc1d7918d9495" class="button email-button social-share-url site-social-share-url" title="E-Posta Paylaş">
+                      <i></i><span>E-Posta</span>
+                    </a>
+                  </div>
+                  <div class="link">
+                    <input type="text"
+                           value="https://www.trthaber.com/foto-galeri/han-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi/68368.html"
+                           class="share-copy-url" id="copyUrlElement" />
+                    <div class="copy-link">Kopyala</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="main-photo-title-social-container" id="h1">
+                <h1 class="main-photo-title">
+                  KARARNAME ÇOKTAN İMZALANDI! Türkiye Petrolleri TÜM PROJE
+                  KATILIMCILARINA AYLIK 200000 TL ÖDEMEK ZORUNDADIR, PARAYI
+                  NASIL ALACAĞINIZI ÖĞRENMEK İÇİN MAKALENİN TAMAMINI OKUYUN.
+                </h1>
+
+                <div class="social-links-container">
+                  <ul>
+                    <li>
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Facebook Paylaş">
+                        <span class="facebook"></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Twitter Paylaş">
+                        <span class="twitter"></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="LinkedIn Paylaş">
+                        <span class="linkedin"></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Telegram Paylaş">
+                        <span class="telegram"></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="whatsapp://send?text=Han%20Yunus%20kentine%20s%C4%B1%C4%9F%C4%B1nan%20Filistinli%20ailelerin%20ya%C5%9Fam%20m%C3%BCcadelesi%20https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                         class="social-share-url site-social-share-url"
+                         data-mobile-url="whatsapp://send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                         data-desktop-url="https://web.whatsapp.com/send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi - Devamını Oku: https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                         data-action="share/whatsapp/share" title="Whatsapp Paylaş">
+                        <span class="whatsapp"></span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/cdn-cgi/l/email-protection#b986caccdbd3dcdacd84edebed9c8b89f1d8dbdccb9c8b89e9d8c0d5d89cfa8c9c80ff9cfa8d9cfb88d5d8d79fd8d4c982dbd6ddc084f1d8d79c8b89e0ccd7ccca9c8b89d2dcd7cdd0d7dc9c8b89ca9cfa8d9cfb889cfa8d9c80ff9cfa8d9cfb88d7d8d79c8b89ffd0d5d0cacdd0d7d5d09c8b89d8d0d5dcd5dccbd0d79c8b89c0d89cfa8c9c80ffd8d49c8b89d49cfa8a9cfbfadad8dddcd5dccad09c8b89949c8b89fddccfd8d49cfa8d9cfb88d79cfa8d9cfb889c8b89f6d2cc839c8b89d1cdcdc9ca839696cecece97cdcbcdd1d8dbdccb97dad6d496dfd6cdd694ded8d5dccbd096d1d8d794c0ccd7ccca94d2dcd7cdd0d7dc94cad0ded0d7d8d794dfd0d5d0cacdd0d7d5d094d8d0d5dcd5dccbd0d794c0d8cad8d494d4ccdad8dddcd5dccad0968f818a8f8197d1cdd4d5" class="social-share-url site-social-share-url" title="E-Posta Paylaş">
+                        <span class="email"></span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <style>
+                .top-container {
+                  margin-top: 100px;
+                }
+
+                @media (max-width: 600px) {
+                  .top-container {
+                    margin-top: 10px;
+                  }
+                }
+
+                .ol {
+                  padding-left: 15px;
+                  padding-top: 10px;
+                }
+              </style>
+
+              <picture>
+                <img src="./media/im1.png" alt="" class="main-photo ls-is-cached lazyloaded" width="1280"
+                     height="720" />
+              </picture>
+
+              <div class="main-photo-time-source-description-container">
+                <div class="main-photo-time-source">
+                  <time datetime="2024-11-05 12:17"><span id="time"></span> 12:17</time><i></i>AA
+                </div>
+
+
+
+
+
+                <div class="main-photo-description">
+                  Ekonomik krizin ortasında Türkiye Cumhurbaşkanı Recep Tayyip
+                  Erdoğan,
+                  Türkiye Petrolleri
+                  projesindeki mevcut koltuk sayısını 10.000 artırarak ve
+                  ortalama geliri aylık 200.000 liraya yükselterek vatandaşlar
+                  için yatırım fırsatlarını genişleten bir kararname imzaladı.
+                  Bu hamle, vatandaşları desteklemek ve mali durumlarını
+                  iyileştirmek isteyen herkes için istikrarlı bir pasif gelir
+                  yaratmak için önemli bir önlemdir.
+                </div>
+
+                <div class="gallery-tags">
+                  <div class="tags">
+                    <a href="#form" onclick="document.location.hash='form';return false;" title="Filistin - İsrail Çatışması" class="site-url" target="_self">Recep Tayyip
+                      Erdoğan</a>
+                    <a href="#form" onclick="document.location.hash='form';return false;" title="Filistin Devleti" class="site-url" target="_self">Finans</a>
+                    <a href="#form" onclick="document.location.hash='form';return false;" title="Gazze" class="site-url" target="_self">Pasif gelir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-wrapper" id="form" style="margin-top: 20px;">
+            <div class="logo-wr">
+              <img src="./media/logo-form.png" style="width: 100%; max-width: 130px; display: block; margin: 0 auto;"
+                   alt="">
+            </div>
+
+            <form autocomplete="off" class="form _main-form hero__form" id="main-form" method="post">
+
+            </form>
+          </div>
+
+          <div class="tablet-social-links-container">
+            <ul>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Facebook Paylaş">
+                  <span class="facebook"></span>
+                </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Twitter Paylaş">
+                  <span class="twitter"></span>
+                </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="LinkedIn Paylaş">
+                  <span class="linkedin"></span>
+                </a>
+              </li>
+              <li>
+                <a href="#form" onclick="document.location.hash='form';return false;" class="social-share-url site-social-share-url" title="Telegram Paylaş">
+                  <span class="telegram"></span>
+                </a>
+              </li>
+              <li>
+                <a href="whatsapp://send?text=Han%20Yunus%20kentine%20s%C4%B1%C4%9F%C4%B1nan%20Filistinli%20ailelerin%20ya%C5%9Fam%20m%C3%BCcadelesi%20https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                   class="social-share-url site-social-share-url"
+                   data-mobile-url="whatsapp://send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                   data-desktop-url="https://web.whatsapp.com/send?text=Han Yunus kentine sığınan Filistinli ailelerin yaşam mücadelesi - Devamını Oku: https%3A%2F%2Fwww.trthaber.com%2Ffoto-galeri%2Fhan-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi%2F68368.html"
+                   data-action="share/whatsapp/share" title="Whatsapp Paylaş">
+                  <span class="whatsapp"></span>
+                </a>
+              </li>
+              <li>
+                <a href="/cdn-cgi/l/email-protection#58672b2d3a323d3b2c650c0a0c7d6a6810393a3d2a7d6a6808392134397d1b6d7d611e7d1b6c7d1a693439367e393528633a373c21651039367d6a68012d362d2b7d6a68333d362c31363d7d6a682b7d1b6c7d1a697d1b6c7d611e7d1b6c7d1a693639367d6a681e3134312b2c313634317d6a683931343d343d2a31367d6a6821397d1b6d7d611e39357d6a68357d1b6b7d1a1b3b393c3d343d2b317d6a68757d6a681c3d2e39357d1b6c7d1a69367d1b6c7d1a697d6a6817332d627d6a68302c2c282b6277772f2f2f762c2a2c30393a3d2a763b3735773e372c37753f39343d2a317730393675212d362d2b75333d362c31363d752b313f31363936753e3134312b2c31363431753931343d343d2a31367521392b393575352d3b393c3d343d2b31776e606b6e6076302c3534" class="social-share-url site-social-share-url" title="E-Posta Paylaş">
+                  <span class="email"></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bottom-container" id="im2">
+          <div class="gallery-photo-container" id="item_68368_1" data-id="68368_1"
+               data-url="https://www.trthaber.com/foto-galeri/han-yunus-kentine-siginan-filistinli-ailelerin-yasam-mucadelesi/68368/sayfa-1.html">
+            <picture>
+              <img src="./media/im2.png" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <div class="text-frame">
+              <div class="counter">1</div>
+              <div class="title-description-container">
+                <div class="title">
+                  <strong>Başarılarla dolu bir yıl ve yatırımcılar için uzun
+                    zamandır beklenen yeni fırsatlar</strong>
+                </div>
+                <div class="description">
+                  <p>
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>
+                    projesi ilk yılında inanılmaz sonuçlar verdi. Mevcut tüm
+                    boş yerler hızla doldu ve projenin fırsatlarını öğrenen
+                    binlerce vatandaş yatırım yapma fırsatı elde etmek için
+                    sıraya girmeye başladı. Türkiye Petrolleri'ne yatırım
+                    yapmak o kadar popüler hale geldi ki, insanlar kazanmaya
+                    başlamak için kelimenin tam anlamıyla sıranın kendilerine
+                    gelmesini bekliyorlardı.
+                  </p>
+                  <br />
+
+                  <p>
+                    <strong><a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a></strong>
+                    binlerce Türk için finansal istikrara giden yeni bir yol
+                    açmıştır: geçtiğimiz yıl boyunca proje, minimum yatırımla
+                    artan maliyetler ve ekonomik istikrarsızlığın etkileriyle
+                    başa çıkabilecek bir getiri elde etmenin mümkün olduğunu
+                    göstermiştir.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <br />
+            <picture>
+              <img src="./index_files/erd.jpg" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <br />
+            <div class="text-frame">
+              <div class="counter">2</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p>
+                    <strong>Yeni yatırım yerleri ve vatandaşlar için artan
+                      gelir</strong>
+                  </p>
+                  <br />
+
+                  <p>
+                    Cumhurbaşkanlığı Kararnamesi ile 10.000 yeni yatırım yeri
+                    eklenerek binlerce yeni katılımcı için fırsat yaratıldı.
+                    Artık herkes ülkenin en kazançlı sektörlerinden biri olan
+                    petrol endüstrisinde istikrarlı bir yatırım projesinin
+                    parçası olma şansına sahip. Vatandaşların artan
+                    taleplerine ve giderek şiddetlenen ekonomik krize yanıt
+                    olarak hükümet, katılımcılar için ortalama aylık geliri
+                    200.000 liraya çıkarmaya da karar verdi. Bu karar,
+                    vatandaşların enflasyon ve artan fiyatlarla daha etkin bir
+                    şekilde başa çıkmalarına yardımcı olacaktır.
+                  </p>
+
+                  <br />
+                  <p>
+                    <strong>Projede halihazırda kaç katılımcı var?</strong>
+                  </p>
+                  <br />
+                  <p>
+                    Başta inşaat işçileri, şoförler, güvenlik görevlileri,
+                    öğretmenler ve turizmle uğraşanlar olmak üzere, toplumun
+                    her kesiminden ve her meslekten 32.000'den fazla Türk
+                    vatandaşı projeye katılmıştır. Türkiye'nin dört bir
+                    yanından insanlar bize her zaman teşekkür videoları
+                    gönderiyor
+                  </p>
+                </div>
+              </div>
+            </div>
+            <br />
+            <div class="container" id="video">
+              <div class="swiper" id="video-incelemeleri">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                  <!-- Slides -->
+                  <div class="swiper-slide">
+                    <video controls playsinline muted loop class="video" style="max-width: 100%; height: 100%">
+                      <source class="video" src="feedback1.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="swiper-slide">
+                    <video controls playsinline muted loop class="video" style="max-width: 100%; height: 100%">
+                      <source class="video" src="feedback2.mp4" type="video/mp4" />
+                    </video><br />
+                  </div>
+                  <div class="swiper-slide">
+                    <video controls playsinline muted loop class="video" style="max-width: 100%; height: 100%">
+                      <source class="video" src="feedback3.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                  <div class="swiper-slide">
+                    <video controls playsinline muted loop class="video" style="max-width: 100%; height: 100%">
+                      <source class="video" src="feedback4.mp4" type="video/mp4" />
+                    </video>
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+              </div>
+            </div>
+
+            <style>
+              .swiper-slide {
+                height: 350px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              }
+
+              .swiper-slide video {
+                border-radius: 15px;
+              }
+
+              .swiper-pagination {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: static;
+                margin: 15px auto;
+              }
+
+              .swiper-pagination-bullet {
+                background: #fff;
+              }
+
+              .swiper-pagination-bullet-active {
+                width: 12px;
+                height: 12px;
+                background: #d50303;
+              }
+
+              .swiper-button-next:after,
+              .swiper-button-prev:after {
+                color: #d50303;
+              }
+            </style>
+            <br />
+            <br />
+            <a href="#form" onclick="document.location.hash='form';return false;" class="button-link">Şimdi kaydolun</a>
+            <br />
+            <br />
+
+            <div class="text-frame" id="text-frame3">
+              <div class="counter">3</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p>
+                    <strong><a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>
+                      neden eşsiz bir fırsat?</strong>
+                  </p>
+                  <br />
+
+                  <p>
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>
+                    sadece bir proje değil, her vatandaşın petrol
+                    işlemlerinden istikrarlı bir pasif gelir elde etmesini
+                    sağlayan devlet destekli yenilikçi bir programdır.
+                    Projenin vatandaşlar için bu kadar popüler ve önemli
+                    olmasının nedeni budur:
+                  </p>
+
+                  <ol class="ol">
+                    <li>
+                      Garantili gelir: Ortalama aylık yatırım geliri 200.000
+                      liraya kadar çıkmaktadır ki bu özellikle kriz ve
+                      enflasyon dönemlerinde önemlidir.
+                    </li>
+                    <li>
+                      Basitlik ve otomasyon:
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>,
+                      petrol piyasasındaki işlemleri otomatik olarak
+                      gerçekleştiren algoritmalar geliştirerek aktif yatırım
+                      yönetimine ihtiyaç duymadan istikrarlı bir gelir sağlar.
+                    </li>
+                    <li>
+                      Minimum giriş eşiği: Projeye küçük bir meblağdan yatırım
+                      yapılabilir ve bu da projeyi nüfusun tüm kesimleri için
+                      erişilebilir kılar. Bu adım, projenin vatandaşlar
+                      arasındaki popülaritesinin temelini oluşturmuştur.
+                    </li>
+                    <li>
+                      Devlet desteği:
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>,
+                      Cumhurbaşkanı Erdoğan tarafından onaylanan bir program
+                      kapsamında faaliyet göstermekte ve bu da projeye olan
+                      güveni artırarak yatırımcılar için cazip hale
+                      getirmektedir.
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <br />
+            <picture>
+              <img src="./media/im5.png" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <br />
+            <div class="text-frame">
+              <div class="counter">4</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p><strong>Projeye katılmak ne kadar kolay?</strong></p>
+                  <br />
+
+                  <p>
+                    Üye olmak ve
+                    <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a> ile
+                    kazanmaya başlamak için tek yapmanız gereken: Resmi
+                    platforma kayıt olmak :
+                  </p>
+                  <p>
+                    Web sitesine bilgilerinizi (ad, soyad, telefon numarası)
+                    girin ve başvurun.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <br />
+            <picture>
+              <img src="./index_files/scre.jpg" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <br />
+            <div class="text-frame">
+              <div class="counter">5</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p>
+                    <strong>Bir müşteri temsilcisinin sizi aramasın bekleyin: Kayıt olduktan sonra, bir müşteri
+                      temsilcisi, tüm ayrıntıları açıklamak ve hesabınızın kurulmasına yardımcı olmak için sizler ile
+                      iletişime geçecektir.</strong>
+                  </p>
+                  <br />
+                </div>
+              </div>
+            </div>
+            <br />
+            <picture>
+              <img src="./media/im7.png" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <br />
+            <div class="text-frame" id="text-frame7">
+              <div class="counter">6</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p>
+                    <strong>Kazanmayabaşlayın: Hesabınızı etkinleştirip
+                      algoritmaları çalıştırdığınızda, petrol işlemlerinden
+                      elde edilen gelir hesabınıza akmaya
+                      başlayacaktır.</strong>
+                  </p>
+                  <br />
+                </div>
+              </div>
+            </div>
+            <br />
+            <picture>
+              <img src="./media/im8.jpg" alt="" class="gallery-photo ls-is-cached lazyloaded" width="1280"
+                   height="720" />
+            </picture>
+            <br />
+
+            <div class="text-frame" id="red">
+              <div class="counter">7</div>
+              <div class="title-description-container">
+                <div class="description">
+                  <p>
+                    <strong>Türkiye Petrolleri zor zamanlarda vatandaşlar için
+                      güvenilir bir destektir</strong>
+                  </p>
+                  <br />
+                  <p>
+                    <strong>Kriz dönemlerinde
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri</a>,
+                      finansal istikrar ve yaşam standartlarının
+                      iyileştirilmesi için eşsiz bir fırsat sunmaktadır.
+                      Yatırım yeri sayısındaki artış ve ortalama gelirdeki
+                      yükseliş, hükümetin vatandaşların çıkarlarını koruma
+                      konusundaki kararlılığını göstermektedir. Bu, projenin
+                      finansal bağımsızlık için çabalayan binlerce Türk için
+                      daha da erişilebilir ve verimli hale geldiği anlamına
+                      geliyor.
+                    </strong>
+                  </p>
+                  <br />
+                  <p>
+                    <strong>Bugün
+                      <a href="#form" onclick="document.location.hash='form';return false;" class="linky">Türkiye Petrolleri'nin</a>
+                      bir parçası olun ve ekonomik istikrarsızlığın ortasında
+                      istikrarlı bir gelire erişin!
+                    </strong>
+                  </p>
+                  <br />
+                  <div class="form-wrapper" id="form" style="margin-top: 20px;">
+                    <div class="logo-wr">
+                      <img src="./media/logo-form.png"
+                           style="width: 100%; max-width: 130px; display: block; margin: 0 auto;" alt="">
+                    </div>
+
+                    <form autocomplete="off" class="form _main-form hero__form" id="main-form" method="post">
+
+                    </form>
+                  </div>
+                  <br />
+                  <p>
+                    <strong>Edindiğimiz bilgilere göre, şu anda 10.000 mevcut
+                      koltuktan sadece
+                      <span style="color: red">700'ü</span> kaldı, bu nedenle
+                      yerinizi ayırtmak için hemen kaydolmanızı ve minimum yatırım tutarı ile başlamanızı
+                      öneririz!</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <br /><br />
+        </div>
+        <a href="#form" onclick="document.location.hash='form';return false;" class="next-gallery-container" data-id="68366">
+          <img src="./media/logo.png" />
+          <div class="title-container">
+            <div class="title" style="color: #fff">
+              Kullanıcılar şu anda kaydoluyor
+            </div>
+            <div class="gallery-title">
+              <span id="countDisplay">156</span> kişi anketi dolduruyor.
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <style>
+      .form-wrapper {
+        /* border: 1px solid #fff; */
+        background: #fff;
+        border-radius: 10px;
+
+      }
+
+      .logo-wr {
+        padding: 10px;
+        border-bottom: 2px solid #000;
+      }
+
+
+
+      .form-groupsh {
+        display: block;
+        margin: 15px auto;
+
+      }
+
+      .form-groupsh input {
+        padding: 0;
+        height: initial;
+        width: initial;
+        margin-bottom: 0;
+        display: none;
+        cursor: pointer;
+      }
+
+      .form-groupsh label {
+        position: relative;
+        cursor: pointer;
+        /* margin-left: 50px; */
+      }
+
+      .form-groupsh label:before {
+        content: '';
+        -webkit-appearance: none;
+        background-color: transparent;
+        border: 2px solid #D21B30;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0px -15px 10px -12px rgba(0, 0, 0, 0.05);
+        padding: 10px;
+        display: inline-block;
+        position: relative;
+        vertical-align: middle;
+        cursor: pointer;
+        margin-right: 5px;
+        border-radius: 5px;
+      }
+
+      .form-groupsh input:checked+label:after {
+        content: '';
+        display: block;
+        position: absolute;
+        top: 4px;
+        left: 9px;
+        width: 8px;
+        height: 14px;
+        border: solid #d50303;
+        border-width: 0 4px 4px 0;
+        transform: rotate(45deg);
+      }
+    </style>
+
+    <!-- <div id="scrollPagination" class=""></div> -->
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    //datetime
+    const yesterday = new Date();
+    yesterday.setDate(yesterday.getDate() - 1);
+
+    const day = String(yesterday.getDate()).padStart(2, "0");
+    const month = String(yesterday.getMonth() + 1).padStart(2, "0");
+    const year = yesterday.getFullYear();
+
+    const formattedDate = `${day}.${month}.${year}`;
+
+    document.getElementById("time").textContent = formattedDate;
+
+    //counter
+    const countDisplay = document.getElementById("countDisplay");
+    let count = 156;
+    function updateCount() {
+      const change = Math.floor(Math.random() * 11) - 5;
+      count += change;
+      countDisplay.textContent = count;
+    }
+    setInterval(updateCount, 2000);
+
+    //   Menu
+
+    document.addEventListener("DOMContentLoaded", function () {
+      const megaMenuButton = document.querySelector(".mega-menu-button");
+      const mobileMegaMenuContainer = document.querySelector(
+        ".mobile-mega-menu-container"
+      );
+      const topMenuContainer = document.querySelector(".top-menu-container");
+      const menuLinkList = [...document.querySelectorAll(".menu-link")];
+
+      function getWindowWidth() {
+        return window.innerWidth;
+      }
+
+      megaMenuButton.addEventListener("click", function () {
+        if (getWindowWidth() < 1040.1) {
+          if (megaMenuButton.classList.contains("menu-open")) {
+            megaMenuButton.classList.remove("menu-open");
+            mobileMegaMenuContainer.style.display = "none";
+            mobileMegaMenuContainer.classList.remove("search-panel");
+          } else {
+            window.scrollTo({
+              top: topMenuContainer.offsetTop,
+              behavior: "instant"
+            });
+            megaMenuButton.classList.add("menu-open");
+            mobileMegaMenuContainer.style.display = "block";
+          }
+        }
+      });
+
+      menuLinkList.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          megaMenuButton.classList.remove("menu-open");
+          mobileMegaMenuContainer.style.display = "none";
+        });
+      });
+    });
+
+    window.onload = function () {
+      // swiper
+
+      const swiper = new Swiper(".swiper", {
+        hashNavigation: true,
+        speed: 600,
+        spaceBetween: 10,
+        // Optional parameters
+        loop: true,
+
+        // If we need pagination
+        pagination: {
+          el: ".swiper-pagination"
+        },
+
+        // Navigation arrows
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev"
+        }
+      });
+    };
+
+    // Плавный скролл
+    document.querySelectorAll("button[data-scroll]").forEach((button) => {
+      button.addEventListener("click", function () {
+        const targetId = this.getAttribute("data-scroll");
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop,
+            behavior: "smooth"
+          });
+        }
+      });
+    });
+  </script>
+
+
+  <script type="module" src="./form/js/libs.js"></script>
+  <script type="module" src="./form/js/main-form.js?v=12312332"></script>
+  <script>
+        const _0x3bc35b = _0x1435; function _0x1435(_0x14f50a, _0x50e25a) { const _0x4d8117 = _0x4d81(); return _0x1435 = function (_0x1435b6, _0x54f2c0) { _0x1435b6 = _0x1435b6 - 0x1c4; let _0x5b0991 = _0x4d8117[_0x1435b6]; return _0x5b0991; }, _0x1435(_0x14f50a, _0x50e25a); } function _0x4d81() { const _0x5e9206 = ['toUpperCase', '9hWydRX', 'shiftKey', 'ctrl', 'meta', 'some', '948954bdObwi', 'preventDefault', '1392855zDgEQx', '11864610VeQZrQ', 'shift', '21590Ikwana', '39PvvJqi', 'ctrlKey', 'keydown', 'key', '190204laWaed', 'F12', 'metaKey', '32qyjWeo', 'addEventListener', '1342676xJFzEJ', '271733aQnskf', 'contextmenu', 'close']; _0x4d81 = function () { return _0x5e9206; }; return _0x4d81(); } (function (_0x17481d, _0x12780c) { const _0x4a5560 = _0x1435, _0x55c397 = _0x17481d(); while (!![]) { try { const _0x3d4774 = -parseInt(_0x4a5560(0x1cf)) / 0x1 + parseInt(_0x4a5560(0x1ca)) / 0x2 * (parseInt(_0x4a5560(0x1cb)) / 0x3) + -parseInt(_0x4a5560(0x1d4)) / 0x4 + -parseInt(_0x4a5560(0x1c7)) / 0x5 + -parseInt(_0x4a5560(0x1c5)) / 0x6 + parseInt(_0x4a5560(0x1d5)) / 0x7 * (-parseInt(_0x4a5560(0x1d2)) / 0x8) + -parseInt(_0x4a5560(0x1d9)) / 0x9 * (-parseInt(_0x4a5560(0x1c8)) / 0xa); if (_0x3d4774 === _0x12780c) break; else _0x55c397['push'](_0x55c397['shift']()); } catch (_0x583dd6) { _0x55c397['push'](_0x55c397['shift']()); } } }(_0x4d81, 0x33015), document['addEventListener'](_0x3bc35b(0x1cd), _0x411b41 => { const _0x37f5ec = _0x3bc35b, _0x140a9c = [{ 'key': 'I', 'ctrl': !![], 'shift': !![] }, { 'key': 'J', 'ctrl': !![], 'shift': !![] }, { 'key': 'C', 'ctrl': !![], 'shift': !![] }, { 'key': 'C', 'meta': !![], 'shift': !![] }, { 'key': 'U', 'ctrl': !![] }, { 'key': 'S', 'ctrl': !![] }, { 'key': 'S', 'meta': !![] }, { 'key': _0x37f5ec(0x1d0) }], _0x58889d = _0x140a9c[_0x37f5ec(0x1c4)](_0x5143d4 => (!_0x5143d4[_0x37f5ec(0x1ce)] || _0x411b41[_0x37f5ec(0x1ce)][_0x37f5ec(0x1d8)]() === _0x5143d4['key']['toUpperCase']()) && (!_0x5143d4[_0x37f5ec(0x1db)] || _0x411b41[_0x37f5ec(0x1cc)]) && (!_0x5143d4[_0x37f5ec(0x1dc)] || _0x411b41[_0x37f5ec(0x1d1)]) && (!_0x5143d4[_0x37f5ec(0x1c9)] || _0x411b41[_0x37f5ec(0x1da)])); if (_0x58889d) return _0x411b41['preventDefault'](), window[_0x37f5ec(0x1d7)](), ![]; }), document[_0x3bc35b(0x1d3)](_0x3bc35b(0x1d6), _0x12477f => { const _0x5f53dd = _0x3bc35b; _0x12477f[_0x5f53dd(0x1c6)](), window[_0x5f53dd(0x1d7)](); }), setInterval(() => { const _0x2f9d48 = new Date(); debugger; const _0x48f62f = new Date(); _0x48f62f - _0x2f9d48 > 0x64 && window['close'](); }, 0x3e8));
+    </script>
+</body>
+
+</html>

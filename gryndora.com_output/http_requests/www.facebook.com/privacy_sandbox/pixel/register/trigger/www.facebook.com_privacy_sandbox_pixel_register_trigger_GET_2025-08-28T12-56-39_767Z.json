@@ -1,0 +1,317 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://www.facebook.com/privacy_sandbox/pixel/register/trigger/?id=740638405533945&ev=PageView&dl=https%3A%2F%2Fgryndora.com%2F%3F%253Futm_source%3DIG8_1840_cat4%2B%25E2%2580%2594%2B%25D0%259A%25D0%25BE%25D0%25BF%25D0%25B8%25D1%258F%26utm_campaign%3DIG8_1840_cat4%26utm_content%3DIY02%26pixel%3D740638405533945%26aff%3D13%26utm_medium%3Dpaid%26utm_source%3Dfb%26utm_id%3D120232744794650180%26utm_term%3D120232744794610180&rl=&if=false&ts=1756385799752&sw=1280&sh=720&v=2.9.226&r=stable&ec=0&o=4126&fbp=fb.1.1756385669450.201957794790809365&eid=ob3_plugin-set_5a81b0274ffa7588d22c51a1bbf7633525bd6fa8bcadb95b706dbf58800436d1&ler=empty&cdl=API_unavailable&pmd[title]=%0A%20%20%20%20Cumhurba%C5%9Fkan%C4%B1%20Erdo%C4%9Fan%27a%20K%C4%B1rg%C4%B1zistan%27da%20Manas%20Ni%C5%9Fan%C4%B1%20takdim%20edildi%20%7C%20TRT%0A%20%20%20%20Haber%20Foto%20Galeri%0A%20%20&plt=9309&it=1756385789026&coo=false&exp=q1&expv2%5B%5D=pl0&expv2%5B%5D=el1&expv2%5B%5D=bc1&rqm=FGET",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": ":authority",
+                "value": "www.facebook.com"
+            },
+            {
+                "name": ":method",
+                "value": "GET"
+            },
+            {
+                "name": ":path",
+                "value": "/privacy_sandbox/pixel/register/trigger/?id=740638405533945&ev=PageView&dl=https%3A%2F%2Fgryndora.com%2F%3F%253Futm_source%3DIG8_1840_cat4%2B%25E2%2580%2594%2B%25D0%259A%25D0%25BE%25D0%25BF%25D0%25B8%25D1%258F%26utm_campaign%3DIG8_1840_cat4%26utm_content%3DIY02%26pixel%3D740638405533945%26aff%3D13%26utm_medium%3Dpaid%26utm_source%3Dfb%26utm_id%3D120232744794650180%26utm_term%3D120232744794610180&rl=&if=false&ts=1756385799752&sw=1280&sh=720&v=2.9.226&r=stable&ec=0&o=4126&fbp=fb.1.1756385669450.201957794790809365&eid=ob3_plugin-set_5a81b0274ffa7588d22c51a1bbf7633525bd6fa8bcadb95b706dbf58800436d1&ler=empty&cdl=API_unavailable&pmd[title]=%0A%20%20%20%20Cumhurba%C5%9Fkan%C4%B1%20Erdo%C4%9Fan%27a%20K%C4%B1rg%C4%B1zistan%27da%20Manas%20Ni%C5%9Fan%C4%B1%20takdim%20edildi%20%7C%20TRT%0A%20%20%20%20Haber%20Foto%20Galeri%0A%20%20&plt=9309&it=1756385789026&coo=false&exp=q1&expv2%5B%5D=pl0&expv2%5B%5D=el1&expv2%5B%5D=bc1&rqm=FGET"
+            },
+            {
+                "name": ":scheme",
+                "value": "https"
+            },
+            {
+                "name": "accept",
+                "value": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+            },
+            {
+                "name": "accept-encoding",
+                "value": "gzip, deflate, br, zstd"
+            },
+            {
+                "name": "accept-language",
+                "value": "en-GB,en-US;q=0.9,en;q=0.8"
+            },
+            {
+                "name": "attribution-reporting-eligible",
+                "value": "trigger=navigation-source, event-source"
+            },
+            {
+                "name": "attribution-reporting-support",
+                "value": "web"
+            },
+            {
+                "name": "priority",
+                "value": "i"
+            },
+            {
+                "name": "referer",
+                "value": "https://gryndora.com/"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            },
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "sec-fetch-dest",
+                "value": "image"
+            },
+            {
+                "name": "sec-fetch-mode",
+                "value": "no-cors"
+            },
+            {
+                "name": "sec-fetch-site",
+                "value": "cross-site"
+            },
+            {
+                "name": "sec-fetch-storage-access",
+                "value": "active"
+            },
+            {
+                "name": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+        ],
+        "queryString": [
+            {
+                "name": "id",
+                "value": "740638405533945"
+            },
+            {
+                "name": "ev",
+                "value": "PageView"
+            },
+            {
+                "name": "dl",
+                "value": "https%3A%2F%2Fgryndora.com%2F%3F%253Futm_source%3DIG8_1840_cat4%2B%25E2%2580%2594%2B%25D0%259A%25D0%25BE%25D0%25BF%25D0%25B8%25D1%258F%26utm_campaign%3DIG8_1840_cat4%26utm_content%3DIY02%26pixel%3D740638405533945%26aff%3D13%26utm_medium%3Dpaid%26utm_source%3Dfb%26utm_id%3D120232744794650180%26utm_term%3D120232744794610180"
+            },
+            {
+                "name": "rl",
+                "value": ""
+            },
+            {
+                "name": "if",
+                "value": "false"
+            },
+            {
+                "name": "ts",
+                "value": "1756385799752"
+            },
+            {
+                "name": "sw",
+                "value": "1280"
+            },
+            {
+                "name": "sh",
+                "value": "720"
+            },
+            {
+                "name": "v",
+                "value": "2.9.226"
+            },
+            {
+                "name": "r",
+                "value": "stable"
+            },
+            {
+                "name": "ec",
+                "value": "0"
+            },
+            {
+                "name": "o",
+                "value": "4126"
+            },
+            {
+                "name": "fbp",
+                "value": "fb.1.1756385669450.201957794790809365"
+            },
+            {
+                "name": "eid",
+                "value": "ob3_plugin-set_5a81b0274ffa7588d22c51a1bbf7633525bd6fa8bcadb95b706dbf58800436d1"
+            },
+            {
+                "name": "ler",
+                "value": "empty"
+            },
+            {
+                "name": "cdl",
+                "value": "API_unavailable"
+            },
+            {
+                "name": "pmd[title]",
+                "value": "%0A%20%20%20%20Cumhurba%C5%9Fkan%C4%B1%20Erdo%C4%9Fan%27a%20K%C4%B1rg%C4%B1zistan%27da%20Manas%20Ni%C5%9Fan%C4%B1%20takdim%20edildi%20%7C%20TRT%0A%20%20%20%20Haber%20Foto%20Galeri%0A%20%20"
+            },
+            {
+                "name": "plt",
+                "value": "9309"
+            },
+            {
+                "name": "it",
+                "value": "1756385789026"
+            },
+            {
+                "name": "coo",
+                "value": "false"
+            },
+            {
+                "name": "exp",
+                "value": "q1"
+            },
+            {
+                "name": "expv2%5B%5D",
+                "value": "pl0"
+            },
+            {
+                "name": "expv2%5B%5D",
+                "value": "el1"
+            },
+            {
+                "name": "expv2%5B%5D",
+                "value": "bc1"
+            },
+            {
+                "name": "rqm",
+                "value": "FGET"
+            }
+        ],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "cache-control",
+                "value": "private, no-store, no-cache, must-revalidate"
+            },
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "content-security-policy",
+                "value": "default-src blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;script-src *.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'nonce-qrwdHp8K' blob: 'self' connect.facebook.net 'wasm-unsafe-eval' https://*.google-analytics.com *.google.com;style-src *.fbcdn.net data: *.facebook.com 'unsafe-inline' https://fonts.googleapis.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* wss://*.whatsapp.com:* wss://*.fbcdn.net attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' http://localhost:3103 wss://gateway.facebook.com wss://edge-chat.facebook.com wss://snaptu-d.facebook.com wss://kaios-d.facebook.com/ v.whatsapp.net *.fbsbx.com *.fb.com https://*.google-analytics.com;font-src data: *.facebook.com *.fbcdn.net *.fbsbx.com https://fonts.gstatic.com;img-src *.fbcdn.net *.facebook.com data: https://*.fbsbx.com facebook.com *.cdninstagram.com fbsbx.com fbcdn.net connect.facebook.net *.carriersignal.info blob: android-webview-video-poster: *.whatsapp.net *.fb.com *.oculuscdn.com *.tenor.co *.tenor.com *.giphy.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google-analytics.com;media-src *.cdninstagram.com blob: *.fbcdn.net *.fbsbx.com www.facebook.com *.facebook.com data: *.tenor.co *.tenor.com https://*.giphy.com;child-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;frame-src *.facebook.com *.fbsbx.com fbsbx.com data: www.instagram.com *.fbcdn.net accounts.meta.com *.accounts.meta.com https://trustly.one/ https://*.trustly.one/ https://paywithmybank.com/ https://*.paywithmybank.com/ https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://td.doubleclick.net *.google.com *.doubleclick.net;manifest-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;object-src data: blob: 'self' https://*.fbsbx.com *.facebook.com *.fbcdn.net;worker-src blob: *.facebook.com data:;block-all-mixed-content;upgrade-insecure-requests;"
+            },
+            {
+                "name": "content-type",
+                "value": "image/png"
+            },
+            {
+                "name": "cross-origin-opener-policy",
+                "value": "same-origin-allow-popups"
+            },
+            {
+                "name": "cross-origin-resource-policy",
+                "value": "cross-origin"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:56:41 GMT"
+            },
+            {
+                "name": "document-policy",
+                "value": "force-load-at-top"
+            },
+            {
+                "name": "document-policy",
+                "value": "include-js-call-stacks-in-crash-reports"
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 01 Jan 2000 00:00:00 GMT"
+            },
+            {
+                "name": "origin-agent-cluster",
+                "value": "?1"
+            },
+            {
+                "name": "permissions-policy",
+                "value": "accelerometer=(), attribution-reporting=(self), autoplay=(), bluetooth=(), browsing-topics=(self), camera=(self), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(self), clipboard-write=(self), compute-pressure=(), display-capture=(self), encrypted-media=(self), fullscreen=(self), gamepad=*, geolocation=(self), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(self), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(self), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), private-state-token-issuance=(), publickey-credentials-get=(self), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=(self);report-to=\"permissions_policy\""
+            },
+            {
+                "name": "pragma",
+                "value": "no-cache"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"max_age\":2592000,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/browser_reporting\\/coop\\/?minimize=0\"}],\"group\":\"coop_report\",\"include_subdomains\":true}, {\"max_age\":259200,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/?device_level=unknown&brsid=7543619576499820904&cpp=C3&cv=1026436087&st=1756385801369\"}]}, {\"max_age\":21600,\"endpoints\":[{\"url\":\"https:\\/\\/www.facebook.com\\/ajax\\/browser_error_reports\\/\"}],\"group\":\"permissions_policy\"}"
+            },
+            {
+                "name": "reporting-endpoints",
+                "value": "coop_report=\"https://www.facebook.com/browser_reporting/coop/?minimize=0\", default=\"https://www.facebook.com/ajax/browser_error_reports/?device_level=unknown&brsid=7543619576499820904&cpp=C3&cv=1026436087&st=1756385801369\", permissions_policy=\"https://www.facebook.com/ajax/browser_error_reports/\""
+            },
+            {
+                "name": "strict-transport-security",
+                "value": "max-age=15552000; preload"
+            },
+            {
+                "name": "vary",
+                "value": "Accept-Encoding"
+            },
+            {
+                "name": "x-content-type-options",
+                "value": "nosniff"
+            },
+            {
+                "name": "x-fb-connection-quality",
+                "value": "EXCELLENT; q=0.9, rtt=49, rtx=0, c=10, mss=1380, tbw=4874, tp=-1, tpl=-1, uplat=151, ullat=0"
+            },
+            {
+                "name": "x-fb-debug",
+                "value": "xmX0EvCAEQBkH4OVHyVBFdyElfx8V0pad2u3xNMmSIU1z8Gsp+fUn/nsjXWZaeQv4QUwwvbEOOoGz403m0aGfA=="
+            },
+            {
+                "name": "x-frame-options",
+                "value": "DENY"
+            },
+            {
+                "name": "x-xss-protection",
+                "value": "0"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 67,
+            "mimeType": "image/png",
+            "text": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAACklEQVR4nGMAAQAABQABDQottAAAAABJRU5ErkJggg==",
+            "encoding": "base64"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": -1,
+        "_transferSize": 3508,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 1094.8589999927879,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0.5850000000000364,
+        "wait": 665.0840000206492,
+        "receive": 1.8809999455697834,
+        "_blocked_queueing": 1.955999992787838,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

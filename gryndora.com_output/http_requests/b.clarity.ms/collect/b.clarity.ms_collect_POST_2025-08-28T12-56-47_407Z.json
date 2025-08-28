@@ -1,0 +1,144 @@
+{
+    "request": {
+        "method": "POST",
+        "url": "https://b.clarity.ms/collect",
+        "httpVersion": "HTTP/1.1",
+        "headers": [
+            {
+                "name": "Accept",
+                "value": "application/x-clarity-gzip"
+            },
+            {
+                "name": "Accept-Encoding",
+                "value": "gzip, deflate, br, zstd"
+            },
+            {
+                "name": "Accept-Language",
+                "value": "en-GB,en-US;q=0.9,en;q=0.8"
+            },
+            {
+                "name": "Connection",
+                "value": "keep-alive"
+            },
+            {
+                "name": "Content-Length",
+                "value": "422"
+            },
+            {
+                "name": "Host",
+                "value": "b.clarity.ms"
+            },
+            {
+                "name": "Origin",
+                "value": "https://gryndora.com"
+            },
+            {
+                "name": "Referer",
+                "value": "https://gryndora.com/"
+            },
+            {
+                "name": "Sec-Fetch-Dest",
+                "value": "empty"
+            },
+            {
+                "name": "Sec-Fetch-Mode",
+                "value": "cors"
+            },
+            {
+                "name": "Sec-Fetch-Site",
+                "value": "cross-site"
+            },
+            {
+                "name": "Sec-Fetch-Storage-Access",
+                "value": "active"
+            },
+            {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            },
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": 684,
+        "bodySize": 636,
+        "postData": {
+            "mimeType": "",
+            "text": "\u001f\u008b\b\u0000\u0000\u0000\u0000\u0000\u0000\n\u00a5\u0091\u00cd\u008a\u00db0\u0014\u0085\u00dfE\u00e0,:\u0087DW\u00ba\u00fa\u000b\u0098\u00d22\u00932\u00fbn\u008a1\u00c1\u0013;\u0019\u00d3\u00f8\u0007\u008f\u0003-\u00a5\u00af\u00d1\u0097\u00e8[\u00f5I\u008a\u00e4\u0096d\u0016]\u0015\u0089\u008b\u00f5\u009d\u00e3\u00a3\u009f\u00fbM4b[\b\u00b9\u00f6ke\u0005\u0018*X\u000f\u00b6\u00e4 F\u00d9\u001f\u00bd\u001a,\u001b\u0001A\u0083\u00fc\u00cc\u00a7)~\u008d\u0095<\u0085'\u0001\u0005\u0099\u0086x\u009e\u00e7\u00f1e\u00bb\u00d9\u009c\u00a6\u00af}=L\u00d5\u00fa0t\u009b\u00b7\u0099\u00de]\u00e6n\u00ff2\\\u00a6C\u0093?~\u00f0{\u00f2,\u00f7\u0087j\u00e6\u00bb\u00ecAe^f\u0081\u00ef\u00b2{\u0099\u0085w\u00b1\u00be\u007fHu\u0097\u00aa\u00cf\u00ee)\u00f3\u00bbUL8T\u00ddX\u00b5\u00a7\u00feu\u00c6\"\r\u00fd\u00dc\u00f4s\u00fe\u00f8I\u00aa\u00d5\u00d8~i\u00ce\u00b9ci\u00b5gi\u008c\u00d6\u0081\u00cd\u00aa:\u001es\u00d2\u00c9\u00dd5u{\u00e9\u00f2\u00b1j\u00eb\u00d5\u00cd\u00d1\u008eOi\u00d5\u00d69)\u00a9\u00b4r\u00cc.\u00b05\u0092\u00bcL\u00ca\u00dcL\u00ddk\u008d\u00a2&J\u0088Jl\u008bBk%A\nd\b\u00c60|\u0089Bkmn\u0019Ef\u00cc\u0095\u00b1\u0085L\u00cc\u00b9+S0\u0089\u0005\u007fe\u0012!2{\u00b3\u0087\u000e Z\u00a0\u00bd\u00c2\u00f8O\u0089\u0082\u00c9\u0006(\u000f\u00f1\u00dc\u00d6u\u00d3\u008b\u0012\u00c5\u00d2T\u0010H9\u008d\u00c0.FY\u0003\u00e3\u00cd\u009f\u001e\u00ca\u00d8x\u0086D\u007f9\u009f\u00ff\u00a7\u0094(\u009c\u00f11I!X\u000b\r\u0002\u00c3\u00c2@A\u0019\u0090\u00fek\u00d0\u0016\u0016\u0085Y\u008e\u00e0\u008c'\u00c8\u00b2,!\u00c6\u00f8\u00a2\t[P\u00bc\u0094\u00f3\f\u00f1\u00e6\u00a3\u0080\u00f8\u00f5\u00e3\u00e72ET\u001c\n.\u00974Z\u00bc\u00e1\u009f^\u009f\u00bc\u00e5\u00f7\u00df\t\u00a0M\u00e4\u00ef\u0002\u0000\u0000"
+        }
+    },
+    "response": {
+        "status": 204,
+        "statusText": "No Content",
+        "httpVersion": "HTTP/1.1",
+        "headers": [
+            {
+                "name": "Access-Control-Allow-Credentials",
+                "value": "true"
+            },
+            {
+                "name": "Access-Control-Allow-Origin",
+                "value": "https://gryndora.com"
+            },
+            {
+                "name": "Connection",
+                "value": "keep-alive"
+            },
+            {
+                "name": "Date",
+                "value": "Thu, 28 Aug 2025 12:56:47 GMT"
+            },
+            {
+                "name": "Request-Context",
+                "value": "appId=cid-v1:2f7711a9-b21e-4abe-a9d6-5b0ce5d18b64"
+            },
+            {
+                "name": "Server",
+                "value": "nginx"
+            },
+            {
+                "name": "Vary",
+                "value": "Origin"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 0,
+            "mimeType": "text/plain",
+            "compression": 0,
+            "text": ""
+        },
+        "redirectURL": "",
+        "headersSize": 276,
+        "bodySize": 0,
+        "_transferSize": 276,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 1.6289999935291708,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0.371,
+        "wait": 456.8159999758452,
+        "receive": 0.387999985832721,
+        "_blocked_queueing": 1.0769999935291708,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

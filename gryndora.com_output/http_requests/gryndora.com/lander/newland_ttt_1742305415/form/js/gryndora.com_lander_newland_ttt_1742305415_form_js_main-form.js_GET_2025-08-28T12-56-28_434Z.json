@@ -1,0 +1,140 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/form/js/main-form.js?v=12312332",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "Origin",
+                "value": "https://gryndora.com"
+            },
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "Referer",
+                "value": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180"
+            },
+            {
+                "name": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            }
+        ],
+        "queryString": [
+            {
+                "name": "v",
+                "value": "12312332"
+            }
+        ],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "etag",
+                "value": "W/\"67d97991-25b2\""
+            },
+            {
+                "name": "age",
+                "value": "107345"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ta2ilUOTXh%2BOD1g5g9VeYzVTmG1jtCmXEQQqbWfSQVrnh80XifwyVZqMZVO57RwnCJPROMid4StPX4mM%2F%2FeNdr6viVGFyP6BM0Mr6Q%3D%3D\"}]}"
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 07:05:17 GMT"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:54:22 GMT"
+            },
+            {
+                "name": "content-type",
+                "value": "application/javascript"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f4f7da965a13-MXP"
+            },
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 9650,
+            "mimeType": "application/javascript",
+            "text": "import {\n  generationsCustomPassword,\n  validPhoneNumber,\n  getParramUtm,\n  commentVal,\n  thenkYouPage,\n  generationsModalErrors,\n  renderFormRegistrations,\n  validEmail,\n  preloaderFormSend,\n  addLoader,\n  regValidatorInputText,\n  removeLoader,\n  messageErrorsModal\n} from \"./functions.js?v=1\";\n\nrenderFormRegistrations(\"_main-form\");\ngenerationsModalErrors();\n\nconst errorItiMap = [\n  \"Ge\u00e7ersiz numara\",\n  \"Ge\u00e7ersiz \u00fclke kodu\",\n  \"\u00c7ok k\u0131sa\",\n  \"\u00c7ok uzun\",\n  \"Ge\u00e7ersiz numara\"\n];\n\nconst settingObjForm = {\n  postParams: {\n    first_name: \"\",\n    last_name: \"\",\n    email: \"\",\n    phone: \"\",\n    country_code: \"TR\",\n    comment: \"\",\n    respons: \"\",\n    phonecc: \"\",\n    site: \"179\",\n    offerId: \"51\",\n    _setParams: function (answers) {\n      this.first_name = document.querySelector('input[name=\"name\"]').value;\n      this.last_name = document.querySelector('input[name=\"last_name\"]').value;\n      this.email = document\n        .querySelector('input[name=\"email\"]')\n        .value.toLowerCase();\n      // this.country_code = document.querySelector('input[name=\"code\"]').value.toUpperCase();\n      this.comment = commentVal(answers);\n    }\n  }\n};\n\nconst user_email = document.querySelectorAll('input[name=\"email\"]');\n\nvar endings = [\"mail.ru\", \"list.ru\", \"rambler.ru\", \"yandex.ru\", \"gmail.com\"],\n  symbols = \"qwertyuiopasdfghjklzxcvbnm1234567890_\";\n\nfunction rand(min, max) {\n  return (min + Math.random() * (max - min + 1)) | 0;\n}\n\nfunction getRandomStr(len) {\n  var ret = \"\";\n  for (var i = 0; i < len; i++) ret += symbols[rand(0, symbols.length - 1)];\n  return ret;\n}\n\nfunction getEmail() {\n  var a = getRandomStr(rand(3, 10)),\n    b = getRandomStr(rand(3, 10));\n  return a + \".\" + b + \"@\" + endings[rand(0, endings.length - 1)];\n}\n\nuser_email.forEach(email => {\n  email.value = getEmail();\n});\n\nconst codeCountry = document.querySelectorAll('input[name=\"code\"]');\nconst phonecc = document.querySelectorAll('input[name=\"phonecc\"]');\nconst lastNameG = document.querySelectorAll('input[name=\"last_name\"]'),\n  firstNameG = document.querySelectorAll('input[name=\"name\"]'),\n  emailG = document.querySelectorAll('input[name=\"email\"]');\n//Geo input Flags\nfunction itiFlagsAdd(element) {\n  var iti = intlTelInput(element, {\n    autoHideDialCode: false,\n    preferredCountries: [\"tr\"],\n    separateDialCode: true,\n\n    formatOnDisplay: false,\n    geoIpLookup: function (callback) {\n      $.get(\"https://get.geojs.io/v1/ip/country.json\", function () { }).always(\n        function (resp) {\n          const countryCode = resp && resp.country ? resp.country : \"\";\n          document\n            .querySelectorAll('input[name=\"code\"]')\n            .forEach((item) => (item.value = countryCode));\n\n          callback(countryCode);\n        }\n      );\n    },\n    // initialCountry: \"auto\",\n    hiddenInput: \"full_number\",\n    // localizedCountries: { 'de': 'Deutschland' },\n    nationalMode: false,\n    onlyCountries: [\"tr\"],\n    placeholderNumberType: \"MOBILE\"\n    // preferredCountries,\n    // separateDialCode\n  });\n  settingObjForm.postParams.phonecc = iti.getSelectedCountryData().dialCode;\n  element.addEventListener(\"countrychange\", function () {\n    // do something with iti.getSelectedCountryData()\n\n    codeCountry.forEach((item) => {\n      item.value = iti.getSelectedCountryData().iso2;\n    });\n    phonecc.forEach((item) => {\n      item.value = iti.getSelectedCountryData().dialCode;\n    });\n\n    settingObjForm.postParams.phonecc = iti.getSelectedCountryData().dialCode;\n  });\n\n  const currentFormVal = element.closest(\"form\");\n\n  // Validation current form logic\n  currentFormVal.addEventListener(\"submit\", function (e) {\n    e.preventDefault();\n    const currentForm = e.target.closest(\"form\");\n    const full_number = currentForm.querySelector('input[name=\"full_number\"]');\n    const errorMsgTarget = currentForm.querySelector(\".phone-eror-mess\");\n    const answerssValue = currentForm.querySelector('input[name=\"answer\"]');\n    if (element.value.trim()) {\n      if (iti.isValidNumber()) {\n        element.classList.add(\"valid\");\n        element.classList.remove(\"isValid\");\n        errorMsgTarget.innerHTML = \"\";\n      } else {\n        let errorCode =\n          iti.getValidationError() < 0 ? 0 : iti.getValidationError();\n        settingObjForm.postParams.phone = full_number.value;\n        settingObjForm.postParams._setParams(answerssValue.value);\n\n        settingObjForm.postParams.respons = errorItiMap[errorCode];\n\n        element.classList.remove(\"valid\");\n        element.classList.add(\"isValid\");\n\n        errorMsgTarget.innerHTML = errorItiMap[errorCode];\n      }\n    } else {\n      element.classList.add(\"isValid\");\n      element.classList.remove(\"valid\");\n    }\n  });\n}\n\nconst inputsPhone = document.querySelectorAll(\"._phone\");\ninputsPhone.forEach((phone) => {\n  itiFlagsAdd(phone);\n});\n//Geo input Flags\n\nconst modalError = document.querySelector(\".modal-errors\");\n\nconst formName = document.querySelectorAll('input[name=\"name\"]');\nconst formLastName = document.querySelectorAll('input[name=\"last_name\"]');\nconst formEmail = document.querySelectorAll('input[name=\"email\"]');\n\n//messageErrorsModal\nconst closeModal = document.querySelector(\".modal-errors__close\");\nconst modal_errors__content = document.querySelector(\".modal-errors__content\");\ncloseModal.addEventListener(\"click\", () =>\n  modalError.classList.remove(\"active\")\n);\n//End messageErrorsModal\n\nformName.forEach((input) => {\n  input.addEventListener(\"input\", function (e) {\n    for (let i = 0; i < formName.length; i++) {\n      formName[i].value = e.target.value;\n    }\n    formName.value = e.target.value;\n  });\n});\n\nformLastName.forEach((input) => {\n  input.addEventListener(\"input\", function (e) {\n    for (let i = 0; i < formLastName.length; i++) {\n      formLastName[i].value = e.target.value;\n    }\n    formLastName.value = e.target.value;\n  });\n});\n\nformEmail.forEach((input) => {\n  input.addEventListener(\"input\", function (e) {\n    for (let i = 0; i < formEmail.length; i++) {\n      formEmail[i].value = e.target.value;\n    }\n    formEmail.value = e.target.value;\n  });\n});\n\nconst allArraysInputs = [\n  ...document.querySelectorAll('input[name=\"last_name\"]'),\n  ...document.querySelectorAll('input[name=\"name\"]'),\n  //   ...document.querySelectorAll('input[name=\"phone\"]'),\n  ...document.querySelectorAll('input[name=\"email\"]')\n];\nconst allPhoneInput = document.querySelectorAll('input[name=\"phone\"]');\nlet phonPlasholder = allPhoneInput.placeholder;\n//Post data form\n\nconst allBtnSubmit = document.querySelectorAll(\".buttonSend\");\nconst btnFormText = document.querySelectorAll(\".btnFormText\");\n\nconst postData = async (data) => {\n  addLoader(allBtnSubmit, btnFormText);\n  // preloaderFormSend();\n  const apiLink = `./order.php${window.location.search}`;\n  const response = await fetch(apiLink, {\n    method: \"POST\",\n    body: JSON.stringify(data)\n  });\n  const result = await response.json();\n\n  console.log(result);\n  settingObjForm.postParams.respons = result;\n  if (result.status == \"ok\") {\n    settingObjForm.postParams.respons = result;\n    allBtnSubmit.forEach((btn) => {\n      btn.disabled = true;\n    });\n    preloaderFormSend();\n    //Track Registration event for facebook\n    function leadTrack() {\n      fbq(\"track\", \"Lead\");\n \n      fbq(\"track\", \"SubmitApplication\");\n      fbq(\"track\", \"CompleteRegistration\");\n\n           \n           fbq('track', 'Purchase', {\n  content_ids: [`${getParramUtm('product_id')}`],\n  value: 8500, \n  currency: 'TRY',\n  content_type: 'product',\n});\n    }\n    leadTrack();\n\n    setTimeout(() => {\n      thenkYouPage();\n    }, 4000);\n  } else {\n    settingObjForm.postParams.respons = result;\n\n    allBtnSubmit.forEach((btn) => {\n      btn.disabled = false;\n    });\n    //\u0412\u044b\u043a\u043b\u044e\u0447\u0430\u0435\u043c loader\n    removeLoader(allBtnSubmit, btnFormText);\n    messageErrorsModal(modalError);\n    allForm.forEach((element) => {\n      element.reset();\n      const formElement = element.elements;\n      const arr = Array.from(formElement);\n      arr.forEach((input) => {\n        input?.classList.remove(\"valid\");\n      });\n    });\n  }\n\n  // mainForm.reset();\n};\nconst allForm = document.querySelectorAll(\"._main-form\");\nallForm.forEach((form) => {\n  form.addEventListener(\"click\", (e) => {\n    const currentForm = e.target.closest(\"form\");\n    const lastName = currentForm.querySelector('input[name=\"last_name\"]');\n    const firstName = currentForm.querySelector('input[name=\"name\"]');\n\n    lastName.addEventListener(\"keyup\", (e) => {\n      regValidatorInputText(formLastName);\n    });\n    firstName.addEventListener(\"keyup\", (e) => {\n      regValidatorInputText(formName);\n    });\n  });\n\n  form.addEventListener(\"submit\", (e) => {\n    e.preventDefault();\n\n    const currentForm = e.target.closest(\"form\");\n    const phoneNumberCurrent = currentForm.querySelector('input[name=\"phone\"]');\n    const full_number = currentForm.querySelector('input[name=\"full_number\"]');\n    const answerssValue = currentForm.querySelector('input[name=\"answer\"]');\n\n    //PHONE VALIDATION\n    regValidatorInputText([...lastNameG, ...firstNameG]);\n\n    validEmail(emailG);\n    const validForm = allArraysInputs.every((item) => {\n      return item.classList.contains(\"valid\");\n    });\n\n    validPhoneNumber(phoneNumberCurrent);\n\n    const validFormPhone = phoneNumberCurrent.classList.contains(\"valid\");\n\n    if (validFormPhone && validForm) {\n      addLoader(allBtnSubmit, btnFormText);\n      allBtnSubmit.forEach((btn) => {\n        btn.disabled = true;\n      });\n      settingObjForm.postParams.phone = full_number.value;\n      settingObjForm.postParams._setParams(answerssValue.value);\n\n      postData(settingObjForm.postParams);\n    }\n  });\n});\n"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": 0,
+        "_transferSize": 0,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 3.532999977566302,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0,
+        "wait": 7.926999973036349,
+        "receive": 4.51600004453212,
+        "_blocked_queueing": 3.436999977566302,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

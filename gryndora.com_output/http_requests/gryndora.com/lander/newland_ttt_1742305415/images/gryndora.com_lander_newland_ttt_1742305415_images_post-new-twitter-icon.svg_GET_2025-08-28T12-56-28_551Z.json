@@ -1,0 +1,175 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/images/post-new-twitter-icon.svg",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": ":authority",
+                "value": "gryndora.com"
+            },
+            {
+                "name": ":method",
+                "value": "GET"
+            },
+            {
+                "name": ":path",
+                "value": "/lander/newland_ttt_1742305415/images/post-new-twitter-icon.svg"
+            },
+            {
+                "name": ":scheme",
+                "value": "https"
+            },
+            {
+                "name": "accept",
+                "value": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+            },
+            {
+                "name": "accept-encoding",
+                "value": "gzip, deflate, br, zstd"
+            },
+            {
+                "name": "accept-language",
+                "value": "en-GB,en-US;q=0.9,en;q=0.8"
+            },
+            {
+                "name": "priority",
+                "value": "i"
+            },
+            {
+                "name": "referer",
+                "value": "https://gryndora.com/lander/newland_ttt_1742305415/index_files/styles.min.css?v=3"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            },
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "sec-fetch-dest",
+                "value": "image"
+            },
+            {
+                "name": "sec-fetch-mode",
+                "value": "no-cors"
+            },
+            {
+                "name": "sec-fetch-site",
+                "value": "same-origin"
+            },
+            {
+                "name": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "age",
+                "value": "105103"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f80d3dbdd8cc-AMS"
+            },
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "content-type",
+                "value": "image/svg+xml"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:56:29 GMT"
+            },
+            {
+                "name": "etag",
+                "value": "W/\"67d97991-3c7\""
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 07:44:45 GMT"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oR%2FoTw0fLbCsbXnj3yVoBye%2BFIBzI1pH8tnPUtAXPZs4jpCIkGxK1HkwIrUClctbXh9HBasSWCB5jgGDGWgHPcrKy%2FO0T4Zj1Djisg%3D%3D\"}]}"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 967,
+            "mimeType": "image/svg+xml",
+            "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg width=\"17.3333333px\" height=\"16.25px\" viewBox=\"0 0 17.3333333 16.25\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">\n    <title>Twitter X New Logo Vector</title>\n    <g id=\"Page-1\" stroke=\"none\" stroke-width=\"1\" fill=\"none\" fill-rule=\"evenodd\">\n        <g id=\"MacBook-Air-13&quot;\" transform=\"translate(-456, -332)\" fill=\"#ADADAD\" fill-rule=\"nonzero\">\n            <g id=\"Twitter-X-New-Logo-Vector\" transform=\"translate(456, 332)\">\n                <path d=\"M0.0423180556,0 L6.73426066,8.96437496 L0,16.2496438 L1.5156265,16.2496438 L7.41170517,9.8701804 L12.1769316,16.25 L17.3333333,16.25 L10.26444,6.78303303 L16.5328464,0 L15.0172199,0 L9.58735109,5.87437803 L5.19978663,0 L0.0423180556,0 Z M2.27130606,1.11845422 L4.64076156,1.11845422 L15.1032785,15.1311896 L12.7345342,15.1311896 L2.27130606,1.11845422 Z\" id=\"path1009\"></path>\n            </g>\n        </g>\n    </g>\n</svg>"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": -1,
+        "_transferSize": 838,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 23.987999960858374,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0.4480000000000004,
+        "wait": 387.21500001220403,
+        "receive": 3.196000005118549,
+        "_blocked_queueing": 13.746999960858375,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}

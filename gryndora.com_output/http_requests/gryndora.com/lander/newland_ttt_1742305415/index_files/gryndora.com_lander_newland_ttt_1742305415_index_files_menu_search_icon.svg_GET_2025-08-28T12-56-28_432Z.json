@@ -1,0 +1,175 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "https://gryndora.com/lander/newland_ttt_1742305415/index_files/menu_search_icon.svg",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": ":authority",
+                "value": "gryndora.com"
+            },
+            {
+                "name": ":method",
+                "value": "GET"
+            },
+            {
+                "name": ":path",
+                "value": "/lander/newland_ttt_1742305415/index_files/menu_search_icon.svg"
+            },
+            {
+                "name": ":scheme",
+                "value": "https"
+            },
+            {
+                "name": "accept",
+                "value": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+            },
+            {
+                "name": "accept-encoding",
+                "value": "gzip, deflate, br, zstd"
+            },
+            {
+                "name": "accept-language",
+                "value": "en-GB,en-US;q=0.9,en;q=0.8"
+            },
+            {
+                "name": "priority",
+                "value": "i"
+            },
+            {
+                "name": "referer",
+                "value": "https://gryndora.com/?%3Futm_source=IG8_1840_cat4+%E2%80%94+%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F&utm_campaign=IG8_1840_cat4&utm_content=IY02&pixel=740638405533945&aff=13&utm_medium=paid&utm_source=fb&utm_id=120232744794650180&utm_term=120232744794610180"
+            },
+            {
+                "name": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"99\", \"Google Chrome\";v=\"139\", \"Chromium\";v=\"139\""
+            },
+            {
+                "name": "sec-ch-ua-mobile",
+                "value": "?0"
+            },
+            {
+                "name": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+            },
+            {
+                "name": "sec-fetch-dest",
+                "value": "image"
+            },
+            {
+                "name": "sec-fetch-mode",
+                "value": "no-cors"
+            },
+            {
+                "name": "sec-fetch-site",
+                "value": "same-origin"
+            },
+            {
+                "name": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+            }
+        ],
+        "queryString": [],
+        "cookies": [],
+        "headersSize": -1,
+        "bodySize": 0
+    },
+    "response": {
+        "status": 200,
+        "statusText": "",
+        "httpVersion": "http/2.0",
+        "headers": [
+            {
+                "name": "access-control-allow-origin",
+                "value": "*"
+            },
+            {
+                "name": "age",
+                "value": "107796"
+            },
+            {
+                "name": "alt-svc",
+                "value": "h3=\":443\"; ma=86400"
+            },
+            {
+                "name": "cache-control",
+                "value": "max-age=864000"
+            },
+            {
+                "name": "cf-cache-status",
+                "value": "HIT"
+            },
+            {
+                "name": "cf-ray",
+                "value": "9763f80d3db7d8cc-AMS"
+            },
+            {
+                "name": "content-encoding",
+                "value": "zstd"
+            },
+            {
+                "name": "content-type",
+                "value": "image/svg+xml"
+            },
+            {
+                "name": "date",
+                "value": "Thu, 28 Aug 2025 12:56:29 GMT"
+            },
+            {
+                "name": "etag",
+                "value": "W/\"67d97991-1e4\""
+            },
+            {
+                "name": "expires",
+                "value": "Sat, 06 Sep 2025 06:59:52 GMT"
+            },
+            {
+                "name": "last-modified",
+                "value": "Tue, 18 Mar 2025 13:48:01 GMT"
+            },
+            {
+                "name": "nel",
+                "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+                "name": "report-to",
+                "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=QuPjAfECM12Fdnq4%2FYeJmgchVeP9XU1jWVqTTqYYkVLHBKpFcK4Qv8CIk99B5TrNFMS9jS%2B9sOZ9bcdlQIdeyEWvb%2FkHywPIVXPyiA%3D%3D\"}]}"
+            },
+            {
+                "name": "server",
+                "value": "cloudflare"
+            },
+            {
+                "name": "vary",
+                "value": "accept-encoding"
+            }
+        ],
+        "cookies": [],
+        "content": {
+            "size": 484,
+            "mimeType": "image/svg+xml",
+            "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"21\" height=\"20\" fill=\"none\" viewBox=\"0 0 21 20\">\n    <path fill=\"#fff\" d=\"M13.778 12.149h-.753l-.266-.257c.934-1.087 1.496-2.497 1.496-4.031 0-3.421-2.773-6.194-6.194-6.194S1.867 4.44 1.867 7.86c0 3.42 2.773 6.194 6.194 6.194 1.534 0 2.944-.562 4.03-1.496l.258.267v.752l4.764 4.755 1.42-1.42-4.755-4.764zm-5.717 0c-2.373 0-4.288-1.915-4.288-4.288S5.688 3.573 8.06 3.573s4.288 1.915 4.288 4.288c0 2.372-1.915 4.288-4.288 4.288z\"/>\n</svg>\n"
+        },
+        "redirectURL": "",
+        "headersSize": -1,
+        "bodySize": -1,
+        "_transferSize": 709,
+        "_error": null,
+        "_fetchedViaServiceWorker": false
+    },
+    "timings": {
+        "blocked": 99.70499996400997,
+        "dns": -1,
+        "ssl": -1,
+        "connect": -1,
+        "send": 0.7949999999999999,
+        "wait": 426.9449999920502,
+        "receive": 1.9030000548809767,
+        "_blocked_queueing": 94.18099996400997,
+        "_workerStart": -1,
+        "_workerReady": -1,
+        "_workerFetchStart": -1,
+        "_workerRespondWithSettled": -1
+    },
+    "serverIPAddress": "128.1.34.57"
+}
